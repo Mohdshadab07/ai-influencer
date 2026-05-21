@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+aiosqlite
+alembic
+pydantic
+pydantic-settings
+python-multipart
+httpx
+apscheduler
+python-jose
+Pillow
+aiofiles
+huggingface_hub
+edge-tts
+gradio_client

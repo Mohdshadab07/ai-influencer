@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+media/generated/*
+!media/generated/.gitkeep
+media/uploads/*
+!media/uploads/.gitkeep
+content_output/
+*.db
+.vite/
+*.log
